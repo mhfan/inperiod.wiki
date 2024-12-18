@@ -5,6 +5,6 @@ Welcome to the inperiod wiki!
 ![Elements cosmic origin](https://github.com/user-attachments/assets/f8f13326-d6b4-482d-be01-9b18c4d5bd00)
 ![Elements flame test](https://github.com/user-attachments/assets/91927d54-afa3-43f9-99ea-d264b41afb1b)
 
-<img width="1048" alt="show-ecfg" src="https://github.com/user-attachments/assets/e6a46fba-04cf-4275-b1e0-db78aecf307d">
-<img width="1048" alt="show-crystal-s" src="https://github.com/user-attachments/assets/32518da9-e1b5-4314-95bc-cffa43ec6fc4">
+<img width="933" alt="Show electron configuration" src="https://github.com/user-attachments/assets/931590e3-34e0-44d8-9209-7febac64306a" />
+<img width="933" alt="Show crystal structure" src="https://github.com/user-attachments/assets/b9c0c651-5d3c-43be-af42-8cd374c5aa07" />
 
